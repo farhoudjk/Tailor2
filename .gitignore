@@ -1,0 +1,6 @@
+*.pth
+*.pkl
+__pycache__/
+.venv/
+hf_cache/
+/tmp/
